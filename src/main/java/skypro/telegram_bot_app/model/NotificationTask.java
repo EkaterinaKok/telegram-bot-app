@@ -2,6 +2,7 @@ package skypro.telegram_bot_app.model;
 
 import jakarta.persistence.*; // Важно: jakarta, а не javax
 import lombok.*;
+
 import java.time.LocalDateTime;
 
 @Entity
